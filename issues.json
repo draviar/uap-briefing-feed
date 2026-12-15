@@ -1,4 +1,96 @@
 {
   "version": 1,
-  "issues": []
+  "issues": [
+    {
+      "number": 2,
+      "published": "2026-12-15",
+      "title": "Expanded watchlist: 90-day sweep, Sept. 16–Dec. 15, 2026",
+      "entries": [
+        {
+          "date": "2026-09-18",
+          "researcher": "Jeremy Corbell & George Knapp",
+          "title": "Sept. 18 · Weaponized: Who can actually use the UAP waiver?",
+          "summary": "The hosts examine the new PURSUE disclosure waiver and ask who receives reports, what protections apply, and whether Congress or the public will see the material. They say the department referred follow-up questions to the White House. The questions identify gaps in the process; they do not establish either a cover-up or that witnesses are protected.",
+          "url": "https://www.youtube.com/watch?v=7el7tjycfvI"
+        },
+        {
+          "date": "2026-09-22",
+          "researcher": "Matthew Szydagis",
+          "title": "Sept. 22 · Reality Check: The case for UAP science",
+          "summary": "Szydagis explains why one camera cannot reliably measure an object's trajectory, how restricted records limit the advisory council, and why holes in one sample known as Art's Parts make a human origin worth testing. His sample assessment was preliminary and applies to that specimen, not every object discussed under that name.",
+          "url": "https://podcasts.apple.com/ca/podcast/the-case-for-uap-science-reality-check/id1837783062?i=1000791176057"
+        },
+        {
+          "date": "2026-10-01",
+          "researcher": "Ryan Graves",
+          "title": "Oct. 1 · Safe Aerospace: From pilot reports to usable evidence",
+          "summary": "Graves and Jonathan Miller discuss how to protect witness identities while preserving enough detail to compare a pilot report with sensor data. Graves recounts reports of close encounters involving dark triangles. Those reports are reasons to investigate aviation safety; they are not measurements confirming any object's shape or origin.",
+          "url": "https://www.youtube.com/watch?v=GXBqRjpeUA4"
+        },
+        {
+          "date": "2026-10-04",
+          "researcher": "Leslie Kean",
+          "title": "Oct. 4 · Anomalous Coalition: Jim Segala and Paul Hynek",
+          "summary": "Kean moderates a discussion of how people report unusual experiences. Segala describes monitoring environmental and physiological signals, and Hynek discusses extending an encounter classification system. These are proposed ways to collect and organize reports, not evidence that any particular experience had a non-human cause.",
+          "url": "https://www.youtube.com/live/uVpKDXAZtFc"
+        },
+        {
+          "date": "2026-10-06",
+          "researcher": "Beatriz Villarroel",
+          "title": "Oct. 6 · Reality Check: Mapping flashes on historic Palomar plates",
+          "summary": "Villarroel and Stephen Bruehl discuss clusters of brief points of light on photographic plates taken before Sputnik. The interview considers plate artifacts and survey bias. Mapping a pattern is testable research, but a cluster is not an identified object or proof of an artificial satellite; the proposed explanation depends on assumptions about the measurements.",
+          "url": "https://podcasts.apple.com/za/podcast/mapping-the-palomar-transient-hotspots-reality-check/id1837783062?i=1000793527724"
+        },
+        {
+          "date": "2026-10-20",
+          "researcher": "Jeremy Corbell & George Knapp",
+          "title": "Oct. 20 · Weaponized: An earlier Jay Stratton interview",
+          "summary": "The hosts release previously unseen excerpts from a 2022 interview. Stratton discusses how government investigators handled Tic Tac, Gimbal, and GoFast and consulted aerospace engineers. The earlier account is valuable for comparing how the story has been told over time; it does not independently substantiate claims about recovered technology.",
+          "url": "https://www.weaponizedpodcast.com/episodes-5/episode-126"
+        },
+        {
+          "date": "2026-10-28",
+          "researcher": "George Knapp & Beatriz Villarroel",
+          "title": "Oct. 28 · Mystery Wire: Vanishing stars, part two",
+          "summary": "Knapp and Ron Futrell air interview excerpts and discuss Villarroel's interpretation of glints and the surviving photographic archive. The key distinction is between the features on the plates, her interpretation of what produced them, and the hosts' speculation about why some archival materials are unavailable.",
+          "url": "https://www.iheart.com/podcast/53-mystery-wire-with-george-kn-329138950/episode/mystery-wire-with-george-knapp--348617979/"
+        },
+        {
+          "date": "2026-11-11",
+          "researcher": "Mick West",
+          "title": "Nov. 11 · Metabunk: Testing a kite explanation in Anchorage",
+          "summary": "No new sit-down interview was verified for West in this sweep. In a dated, public reconstruction, he used Sitrec and wind conditions to test whether a tethered octopus-shaped kite could reproduce the appearance of a filmed object. The reconstruction tests plausibility; it does not independently identify the object.",
+          "url": "https://www.metabunk.org/threads/anchorage-alaska-%E2%80%94-november-4-2026-%E2%80%94-octopus-kite.15178/"
+        },
+        {
+          "date": "2026-11-12",
+          "researcher": "Ryan Graves",
+          "title": "Nov. 12 · Safe Aerospace: Trevor Gardner's Pearl Harbor-Hickam sighting",
+          "summary": "Graves reviews Gardner's photos and video alongside his account of watching a white object that reappeared and changed appearance. Gardner says he was told there was no radar return. The episode provides a witness account and imagery, not the underlying radar record or a confirmed identification.",
+          "url": "https://podcasts.apple.com/ca/podcast/army-imagery-analyst-filmed-a-uap-over-pearl-harbor/id6790817856?i=1000801551729"
+        },
+        {
+          "date": "2026-11-17",
+          "researcher": "Jeremy Corbell & George Knapp",
+          "title": "Nov. 17 · Weaponized: Jonathan Caplan on British UFO records",
+          "summary": "The hosts interview barrister Jonathan Caplan about Britain's historical interest in UFOs and his claims of a Five Eyes recovery arrangement. Keep the historical records separate from the unverified accounts. Caplan also acknowledges that an image used in his book came from a film still, a concrete example of why image provenance matters.",
+          "url": "https://www.weaponizedpodcast.com/episodes-5/episode-129"
+        },
+        {
+          "date": "2026-12-01",
+          "researcher": "Robert Powell",
+          "title": "Dec. 1 · The Micah Hanks Program: SCU's open-source cameras",
+          "summary": "Powell discusses the Scientific Coalition for UAP Studies' effort to develop automated, open-source camera stations. The point is to replace hard-to-interpret one-off photos with observations that can be checked. It's a camera development and fundraising project, not a report of detections from a deployed network.",
+          "url": "https://micahhanks.com/podcast/2026/12/01/12-01-26-capturing-the-phenomenon-historys-best-ufo-photo-evidence/"
+        },
+        {
+          "date": "2026-12-05",
+          "researcher": "Leslie Kean",
+          "title": "Dec. 5 · Anomalous Coalition: Jay Stratton and Dan Farah",
+          "summary": "Kean questions the former UAP Task Force director and the Age of Disclosure filmmaker about congressional briefings, access to sensor data, and Stratton's claimed firsthand observations. The interview puts their accounts on the public record; it does not provide the underlying sensor records or physical evidence needed to test the strongest claims.",
+          "url": "https://www.youtube.com/watch?v=BaGYavCoxmA"
+        }
+      ]
+    }
+  ]
 }
